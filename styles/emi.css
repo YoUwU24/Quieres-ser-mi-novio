@@ -1,0 +1,29 @@
+h1{
+   text-align: center;
+   font-weight: bold;
+   background-color: pink;
+}
+#bot1{
+background-color: pink;
+color: gray;
+
+}
+#bot2{
+    background-color: pink;
+    color: gray;
+    
+}
+div{
+    text-align: center;
+}
+body{
+    background-color: gray;
+}
+p{
+    text-align: center;
+}
+.cont{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
